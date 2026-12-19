@@ -4,8 +4,6 @@ created: "2026-04-11 12:28"
 tags file:
   - [[GPU]]
 ---
-***
-
 SIMD is a hardware execution model where a single control unit broadcasts one instruction to multiple processing elements (ALUs).
 
 - Inside the GPU, the "Cores" aren't actually independent; they are organized into **ALU lanes** (usually 32 wide).

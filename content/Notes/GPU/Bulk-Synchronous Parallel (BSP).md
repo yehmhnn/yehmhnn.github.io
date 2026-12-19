@@ -4,8 +4,6 @@ created: "2026-04-07 08:33"
 tags file:
   - [[GPU]]
 ---
-***
-
 This is the "rhythm" of GPU execution. It consists of three repeating phases:
 1. Concurrent Computation: 
 	- Thousands of threads do their work independently.

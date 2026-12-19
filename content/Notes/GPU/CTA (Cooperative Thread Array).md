@@ -4,7 +4,6 @@ created: "2026-04-14 18:15"
 tags file:
   - [[GPU]]
 ---
-***
 **CTA** stands for **Cooperative Thread Array**. In the CUDA thread hierarchy, this is the formal name for a **Thread Block**.
 
 - **Mapping:** Each CTA is mapped to exactly one **Streaming Multiprocessor (SM)**.

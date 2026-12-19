@@ -4,8 +4,6 @@ created: "2026-04-07 08:36"
 tags file:
   - [[GPU]]
 ---
-***
-
 In GPU architecture, Shared Memory is not one big solid block of RAM; it is divided into 32 equal-sized modules called Banks.
     
 - The Rule: These 32 banks can be accessed simultaneously. If 32 threads in a warp each ask for data from 32 different banks, the request is completed in one cycle.

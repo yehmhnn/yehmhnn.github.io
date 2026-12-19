@@ -28,8 +28,11 @@ Look at the very bottom of both towers where you see **Inputs** and **Outputs (s
 - **Input/Output Embedding:** Words are converted into high-dimensional vectors (lists of numbers) that capture their core definition.
     
 * **Outputs (shifted right):** This label represents how text enters the Decoder. Its exact behavior depends entirely on whether the model is **learning** or **generating**:
-    * **During Training (Parallel Learning):** We feed the entire target sentence in at once, but shifted right by inserting a `<START>` token at the beginning (e.g., feeding `["<START>", "I", "want", "to"]` to predict `["I", "want", "to", "eat"]`). Together with Masked Attention, this forces the model to learn to predict the next word in parallel without "cheating" by looking ahead.
-    * **During Inference (The Real-Time Loop):** When actively generating text, there is no future text to shift. The Decoder starts by reading only the `<START>` token, predicts the first word, and then feeds that output word *back* into its own input to predict the next, creating a step-by-step feedback loop.
+    * **During Training (Parallel Learning):** 
+	    * We feed the entire target sentence in at once, but shifted right by inserting a `<START>` token at the beginning (e.g., feeding `["<START>", "I", "want", "to"]` to predict `["I", "want", "to", "eat"]`). Together with Masked Attention, this forces the model to learn to predict the next word in parallel without "cheating" by looking ahead.
+	    * The predicted output does NOT get fed back into the Output Embedding during that training pass.
+    * **During Inference (The Real-Time Loop):** 
+	    * When actively generating text, there is no future text to shift. The Decoder starts by reading only the `<START>` token, predicts the first word, and then feeds that output word *back* into its own input to predict the next, creating a step-by-step feedback loop.
 
 - **Positional Encoding ($\sim$):** Because the architecture doesn't process text sequentially, it has no native concept of word order. The model injects a mathematical wave function (the sine/cosine symbol) into the embeddings via the plus sign ($\oplus$). This mathematically stamps the position of each word into its data vector.
 

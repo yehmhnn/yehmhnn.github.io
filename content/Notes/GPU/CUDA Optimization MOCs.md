@@ -59,8 +59,3 @@ _Focus: Reducing the cost of coordination._
 | **Scheduling**    | **Latency (Wait time)**    | [[Parallel Slackness]] (via **BSP Model**)             |
 | **Scheduling**    | **Synchronization Stalls** | **BSP Phase Tuning**, **Cooperative Groups**           |
 
-[[Bulk-Synchronous Parallel (BSP)]]
-
-
----
-# Reference

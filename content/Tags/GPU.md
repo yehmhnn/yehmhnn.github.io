@@ -3,8 +3,6 @@ title: GPU
 created: "2026-04-07 08:28"
 tags file:
 ---
-***
-
 ### **Pillar 1: Architecture & Hardware**
 
 - `[[CPU vs GPU Die Shots]]`: Latency vs. Throughput design.

@@ -4,8 +4,6 @@ created: "2026-04-14 21:18"
 tags file:
   - [[GPU]]
 ---
-***
-
 ## 1. Overview
 
 The **Streaming Multiprocessor (SM)** is the core hardware unit of a GPU where the actual execution of threads occurs. 

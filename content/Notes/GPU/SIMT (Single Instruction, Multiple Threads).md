@@ -4,7 +4,6 @@ created: "2026-04-11 12:21"
 tags file:
   - [[GPU]]
 ---
-***
 This is the "Secret Sauce" invented by NVIDIA. It is the **Execution Model**.
 
 - **Why it exists:** Hardware is [[SIMD (Single Instruction, Multiple Data)]] (fast but rigid), but software is [[SPMD (Single Program, Multiple Data)]] (flexible).

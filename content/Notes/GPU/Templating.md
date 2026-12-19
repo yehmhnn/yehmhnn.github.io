@@ -4,8 +4,6 @@ created: "2026-04-13 10:31"
 tags file:
   - [[GPU]]
 ---
-***
-
 ## 1. Overview
 
 In CUDA, **Templating** isn't just about code reuse; it is a powerful **performance optimization**. It allows you to move logic from "Runtime" (when the GPU is running) to "Compile-time" (when `nvcc` is building the code).
@@ -47,7 +45,3 @@ if (user_wants_math) {
 ### **Phase 3: Performance (On your GPU)**
 
 The GPU receives **only one version**. It doesn't see an `if` statement. It doesn't "wait" to decide. It just starts running the instructions it was given.
-
-
----
-# Reference

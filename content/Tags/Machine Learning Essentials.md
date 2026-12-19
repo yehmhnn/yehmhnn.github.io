@@ -5,7 +5,7 @@ tags file:
 ---
 ## Chapter 1. Introduction
 
-- `[[What is Machine Learning]]` — Core paradigms, definitions, and setting the mathematical playground.
+- `[[What is Machine Learning]]`
     
 
 ## Chapter 2. Classification
@@ -19,7 +19,6 @@ tags file:
 - [[Support Vector Machines (SVM)]] — Optimal margin hyperplanes and kernel boundary concepts.
     
 - `[[Cross-Validation Techniques]]` — Out-of-sample error estimation, validation splits, and preventing data leakage.
-    
 
 ### 2.4 – 2.6: Statistical & Probabilistic Classifiers
 
@@ -48,7 +47,19 @@ tags file:
 
 - [[Fully Connected Network (FCN)]] — Deep architectural layer sequencing, neuron allocations, and the structural bias neuron trick.
 
+### Neural Network Training & Regularization
+
 - [[Neural Network Training Tricks]]
+- Regularization
+    - `[[Underfitting and Overfitting]]`
+    - `[[The Bias-Variance Trade-off]]`
+    - `[[Data Augmentation & Self-Supervised Learning]]`
+    - `[[Ensemble Learning]]`
+    - `[[Dropout]]`
+    - `[[Early Stopping]]`
+    - `[[Bottleneck Layers]]`
+    - `[[L2 Regularization]]`
+    - `[[Lp Norms]]`
 
 last layer for classification tasks:
 the probability is not real. it just shows the sense of the order

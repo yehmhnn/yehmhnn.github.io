@@ -4,8 +4,6 @@ created: "2026-04-14 17:36"
 tags file:
   - [[GPU]]
 ---
-***
-
 **Branch Divergence** is a hardware-level performance penalty that occurs when threads within a single **warp** (the fundamental scheduling unit of 32 threads) are forced to follow different execution paths due to a conditional branch, such as an `if-else` or `switch` statement.
 
 ---
@@ -44,7 +42,7 @@ The core of the problem lies in the [[SIMT (Single Instruction, Multiple Threads
 
 ---
 
-### 3. Key Summary for the Exam
+### 3. Key Summary
 
 |**Term**|**Detail**|
 |---|---|
@@ -52,11 +50,3 @@ The core of the problem lies in the [[SIMT (Single Instruction, Multiple Threads
 |**Independence**|Different warps can follow different paths with **no penalty**.|
 |**Detection**|Low "Warp Execution Efficiency" in profilers.|
 |**Best Practice**|Use contiguous indexing to keep active threads together.|
-
-> [!NOTE] Remember for Feb 05: Warps are **transparent** to the user (defined by the JIT compiler), whereas CTAs/Blocks are **opaque** (defined by you). Divergence only matters at that "transparent" warp level.
-
-Does the difference between how the hardware handles "interleaved" vs "contiguous" threads make the SIMT bottleneck clearer for your notes?
-
-
----
-# Reference
